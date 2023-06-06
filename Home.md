@@ -46,3 +46,6 @@ public class WikiPortadaGenerator {
 *¡Explora, aprende y únete a la comunidad de programadores con Los Chiperos en la Tecnicatura Universitaria en Programación 2023!*
 
 #### **¡Diviértete explorando nuestra wiki y aprovecha al máximo tu experiencia en la Tecnicatura Universitaria en Programación!**
+
+![cursos](https://github.com/CodeSystem2022/2023-los_chiperos/assets/92276879/6ca222f2-0225-40a3-9195-aa3e0bcb7290)
+
